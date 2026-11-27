@@ -1,5 +1,5 @@
-const CACHE = "glow-tracker-35b6bf237770ad";
-const PRECACHE = ["./","./assets/index-DsIhFcZA.js","./assets/index-aE75F34y.css","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest","./manus-routes.json","./visuals/spa-entry.webp","./visuals/spa-welcome.webp"];
+const CACHE = "glow-tracker-2e82c6c428ad00";
+const PRECACHE = ["./","./assets/index-DMVnwLq0.css","./assets/index-DMbK9NTd.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest","./manus-routes.json","./visuals/spa-entry.webp","./visuals/spa-welcome.webp"];
 const SCOPE = self.registration.scope;
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(PRECACHE.map(path => new URL(path, SCOPE).href))).then(() => self.skipWaiting()));
